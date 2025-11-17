@@ -1,0 +1,14 @@
+# ignore venv folder
+venv/
+
+# ignore Python cache files
+__pycache__/
+
+# ignore database 
+*.db
+
+#ignore log files
+*.log
+
+# ignore environment variable files
+.env
