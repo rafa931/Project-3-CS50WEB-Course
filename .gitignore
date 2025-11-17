@@ -12,3 +12,4 @@ __pycache__/
 
 # ignore environment variable files
 .env
+
