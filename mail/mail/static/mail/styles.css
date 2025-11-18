@@ -28,8 +28,13 @@ body {
     border-bottom: 1px solid #1b1b1b;
     cursor: pointer;
     border-radius: 10px;
+    transition: scale 0.3s;
 }
 
+.email-item:hover
+{
+    scale: calc(1.02);
+}
 .email-item p {
     margin: 0.5px;
 }
@@ -62,6 +67,12 @@ input[type="submit"] {
     border-radius: 10px;
     border: 1px solid #ccb00e;
     padding: 10px;
+    box-shadow: 1px 1px 5px rgba(146, 146, 146, 0.3);
+    transition: scale 0.3s;
+}
+
+.email-det:hover {
+    scale: calc(1.01);
 }
 
 hr {
